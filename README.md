@@ -62,10 +62,10 @@ The project repositories are private; the Java study applications are coursework
 <div align="center">
 
 <!-- profile-metrics:start -->
-<img width="480" src="assets/stats.svg?v=00108f81e4b0d5e6" alt="GitHub overview from the official API" />
-<img width="340" src="assets/top-langs.svg?v=00108f81e4b0d5e6" alt="All detected languages by code size; repository scope and inventory check time shown in chart" />
+<img width="480" src="assets/stats.svg?v=d0fdc2a523a14735" alt="GitHub overview from the official API" />
+<img width="340" src="assets/top-langs.svg?v=d0fdc2a523a14735" alt="All detected languages by code size; repository scope and inventory check time shown in chart" />
 
-<img width="100%" src="assets/activity.svg?v=00108f81e4b0d5e6" alt="Daily contributions returned by GitHub, with the last check time" />
+<img width="100%" src="assets/activity.svg?v=d0fdc2a523a14735" alt="Daily contributions returned by GitHub, with the last check time" />
 <!-- profile-metrics:end -->
 
 [![Automatic profile updates](https://github.com/Hj0nstep/Hj0nstep/actions/workflows/profile-assets.yml/badge.svg)](https://github.com/Hj0nstep/Hj0nstep/actions/workflows/profile-assets.yml)
