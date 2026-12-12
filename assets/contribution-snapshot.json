@@ -1,14 +1,10 @@
 {
-  "checkedAt": "2026-12-11T10:13:51.423Z",
-  "activityCheckedAt": "2026-12-11T10:13:51.423Z",
+  "checkedAt": "2026-12-12T05:51:42.872Z",
+  "activityCheckedAt": "2026-12-12T05:51:42.872Z",
   "pastYearContributions": 284,
   "privateContributionsReported": 251,
   "hasSharedPrivateContributions": true,
   "days": [
-    {
-      "date": "2026-11-11",
-      "contributions": 24
-    },
     {
       "date": "2026-11-12",
       "contributions": 27
@@ -127,6 +123,10 @@
     },
     {
       "date": "2026-12-11",
+      "contributions": 0
+    },
+    {
+      "date": "2026-12-12",
       "contributions": 0
     }
   ]
